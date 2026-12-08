@@ -1,0 +1,20 @@
+{
+  "name": "mem_mesh",
+  "package": "mem-mesh",
+  "version": "1.0.0",
+  "title": "مكتبة mem_mesh — مكتبة app للغة APL للغة APL",
+  "description": "مكتبة app للغة APL. كلمات عربية للغة APL تلف حزمة app.",
+  "entry": "mem_mesh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mem-mesh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mem_mesh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mem_mesh"
+}
